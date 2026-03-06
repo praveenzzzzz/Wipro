@@ -1,0 +1,25 @@
+
+
+<suite name="ParaBank Automation">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Banking Tests">
+
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.RegisterTests"/>
+            <class name="tests.TransferFundsTests"/>
+            <class name="tests.BillPayTests"/>
+            <class name="tests.LoanTests"/>
+            <class name="tests.TransactionTests"/>
+            <class name="tests.ProfileUpdateTests"/>
+            <class name="tests.EndToEndBankingTest"/>
+            <class name="tests.AccountTests"/>
+        </classes>
+
+    </test>
+
+</suite>
